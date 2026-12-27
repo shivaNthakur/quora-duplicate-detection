@@ -16,3 +16,6 @@ A classical NLP pipeline that predicts whether two Quora questions have the same
 
 ## Tech Stack
 `Python` • `Pandas` • `Scikit-Learn` • `SciPy (Sparse)` • `XGBoost` • `NLTK` • `RapidFuzz` • `BeautifulSoup`
+
+## References
+* [FuzzyWuzzy: Fuzzy String Matching in Python — SeatGeek ChairNerd](https://chairnerd.seatgeek.com/fuzzywuzzy-fuzzy-string-matching-in-python/)
